@@ -1,0 +1,182 @@
+/* Style the whole webpage */
+body{
+    margin:0;
+    padding:0;
+
+    background:#f5f5f5;
+
+    font-family:Arial, sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+}
+
+/* Login Card */
+.login-container{
+
+    background:white;
+
+    width:350px;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+
+}
+
+/* Heading */
+.login-container h1{
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+/* Labels */
+label{
+
+    display:block;
+
+    margin-bottom:5px;
+
+    font-weight:bold;
+
+}
+
+/* Input Boxes */
+input{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-bottom:20px;
+
+    border:1px solid gray;
+
+    border-radius:5px;
+
+    box-sizing:border-box;
+
+}
+
+/* Login Button */
+button{
+
+    width:100%;
+
+    padding:10px;
+
+    background:#007BFF;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+/* Button Hover Effect */
+button:hover{
+
+    background:#0056b3;
+
+}
+
+/* Paragraph */
+p{
+
+    text-align:center;
+
+}
+
+/* Register Link */
+a{
+
+    text-decoration:none;
+
+    color:#007BFF;
+
+}
+
+a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+
+/* Chat Container */
+
+.chat-container{
+
+    width:500px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+
+}
+
+/* Chat Heading */
+
+.chat-container h1{
+
+    text-align:center;
+
+}
+
+/* Welcome */
+
+#welcomeMessage{
+
+    text-align:center;
+
+    font-weight:bold;
+
+    color:green;
+
+}
+
+/* Chat Box */
+
+#chatBox{
+
+    margin-top:20px;
+
+    height:250px;
+
+    border:1px solid gray;
+
+    padding:10px;
+
+    overflow-y:auto;
+
+    background:#fafafa;
+
+}
+
+/* Send Button */
+
+#sendBtn{
+
+    margin-top:15px;
+
+}
